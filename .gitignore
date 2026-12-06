@@ -49,3 +49,8 @@ paper/
 # .csproj files on open
 tests/fixtures/**/obj/
 tests/fixtures/**/bin/
+
+# Local secrets: never committed
+.env
+.env.*
+!.env.example
